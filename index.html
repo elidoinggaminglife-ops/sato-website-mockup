@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sato Japanese Steakhouse · Hibachi &amp; Sushi in Columbia, SC since 1987</title>
+<meta name="description" content="Sato Japanese Steakhouse: hibachi grill tables, a full sushi bar and seafood at 1999 N Beltline Blvd, Columbia, SC. Serving Columbia since 1987. Call (803) 782-1064.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#131011; --coal:#1C1817; --coal2:#26201E; --line:#3A312D;
+  --paper:#F7F1E8; --paper2:#EFE6D8; --text:#2A2321; --muted:#776A62;
+  --red:#D02A2A; --red-d:#A81F1F; --gold:#E9A93B; --gold-l:#F6CF7E; --cream:#F3E9DA;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--text);background:var(--paper);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Shippori Mincho B1",Georgia,serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+.dark .eyebrow{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 22px -10px rgba(208,42,42,.8)}
+.btn-red:hover{background:var(--red-d)}
+.btn-gold{background:var(--gold);color:#1B130C}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-line{background:transparent;color:var(--text);border:1.5px solid #CDBFAE}
+.btn-line:hover{border-color:var(--text)}
+
+/* status bar */
+.status{background:var(--ink);color:#D9CFC6;font-size:13.5px}
+.status .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:8px;padding-bottom:8px}
+.status a{color:#fff;text-decoration:none;font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#fff}
+.badge i{width:9px;height:9px;border-radius:50%;background:#5BC46A;box-shadow:0 0 0 4px rgba(91,196,106,.18)}
+.badge.closed i{background:#E2584E;box-shadow:0 0 0 4px rgba(226,88,78,.2)}
+.badge span{color:#B9ADA4;font-weight:500}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(19,16,17,.94);backdrop-filter:blur(10px);border-bottom:1px solid #2B2422}
+header.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo b{font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:31px;letter-spacing:.14em;color:var(--red)}
+.logo small{font-size:9.5px;letter-spacing:.24em;color:#CFC3B8;margin-top:5px;font-weight:600}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{color:#E7DDD3;text-decoration:none;font-weight:600;font-size:15px}
+nav.main a:hover{color:var(--gold-l)}
+.head-cta{display:flex;gap:10px}
+.head-cta .btn{padding:10px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#0E0B0B;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/grill-flame.jpg) center 40%/cover no-repeat}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,9,9,.92) 0%,rgba(12,9,9,.72) 42%,rgba(12,9,9,.15) 75%),linear-gradient(0deg,rgba(12,9,9,.85),transparent 40%)}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:84px}
+.hero h1{font-size:clamp(40px,6vw,74px);font-weight:800;max-width:720px;margin:18px 0 18px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:19px;max-width:560px;color:#E6DCD2;margin:0 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 16px;backdrop-filter:blur(6px)}
+.fact b{display:block;font-family:"Shippori Mincho B1",serif;font-size:22px;color:var(--gold-l)}
+.fact span{font-size:13px;color:#D8CDC3}
+
+/* intro cards */
+.ways{background:var(--coal);color:#EDE3D9;padding:0 0 72px}
+.ways .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;transform:translateY(-36px)}
+.way{background:var(--coal2);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .2s,border-color .2s}
+.way:hover{transform:translateY(-4px);border-color:#5A4A40}
+.way img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.way .b{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.way h3{font-size:21px;color:#fff}
+.way p{margin:0;font-size:14.5px;color:#BFB2A8}
+.way .from{margin-top:auto;padding-top:10px;font-weight:700;color:var(--gold-l);font-size:14px}
+
+/* tonight */
+.tonight{background:var(--coal);color:#EDE3D9;padding:12px 0 88px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(30px,4vw,46px);margin-top:12px}
+.dark h2{color:#fff}
+.sec-head p{margin:10px 0 0;max-width:560px;color:var(--muted)}
+.dark .sec-head p{color:#B9ACA2}
+.daypick{display:flex;gap:6px;flex-wrap:wrap}
+.daypick button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#CFC3B8;cursor:pointer}
+.daypick button.on{background:var(--gold);color:#1B130C;border-color:var(--gold)}
+.specials{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.sp{background:var(--coal2);border:1px solid var(--line);border-radius:var(--r);padding:24px;position:relative;overflow:hidden}
+.sp .tag{display:inline-block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:10px}
+.sp h3{font-size:24px;color:#fff;margin-bottom:6px}
+.sp .when{font-size:14px;color:#B9ACA2;margin-bottom:16px}
+.sp ul{list-style:none;margin:0;padding:0}
+.sp li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px dashed #43382F;font-size:15px}
+.sp li b{color:var(--gold-l);font-variant-numeric:tabular-nums}
+.sp.feature{background:linear-gradient(160deg,#3A1714,#231B19 65%);border-color:#5B2A22}
+.sp.feature::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(233,169,59,.28),transparent 70%)}
+.sp .now[hidden]{display:none}
+.sp .now{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;background:#5BC46A;color:#0F2412;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+.sp-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.mini{display:flex;gap:16px;align-items:center;background:var(--coal2);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px}
+.mini .ic{width:46px;height:46px;border-radius:12px;background:rgba(233,169,59,.14);display:grid;place-items:center;color:var(--gold);flex:none}
+.mini .ic svg{width:24px;height:24px}
+.mini h4{font-size:18px;color:#fff;margin-bottom:2px}
+.mini p{margin:0;font-size:14px;color:#B9ACA2}
+.mini b{color:var(--gold-l)}
+
+/* menu */
+.menu{padding:96px 0}
+.menu-tools{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.search{flex:1;min-width:240px;max-width:380px;position:relative}
+.search input{width:100%;font:inherit;padding:13px 16px 13px 44px;border-radius:999px;border:1.5px solid #D8CBBB;background:#fff;outline:none}
+.search input:focus{border-color:var(--red)}
+.search svg{position:absolute;left:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:26px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{font:inherit;font-weight:700;font-size:14.5px;padding:10px 16px;border-radius:999px;border:1.5px solid #D8CBBB;background:transparent;color:var(--text);cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.menu-body{display:grid;grid-template-columns:1fr 360px;gap:36px;align-items:start}
+.panel-note{background:var(--paper2);border-radius:14px;padding:14px 18px;font-size:14.5px;color:#5C4F47;margin-bottom:18px}
+.panel-note b{color:var(--text)}
+.group{margin-bottom:30px}
+.group h3{font-size:24px;margin-bottom:4px}
+.group .gsub{font-size:14px;color:var(--muted);margin:0 0 10px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.item{display:flex;gap:12px;justify-content:space-between;padding:13px 0;border-bottom:1px solid #E3D8C9}
+.item .n{font-weight:700}
+.item .d{font-size:13.5px;color:var(--muted);margin-top:2px}
+.item .p{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--red-d)}
+.item mark{background:#FBE3A6;color:inherit;border-radius:3px}
+.empty{padding:30px;text-align:center;color:var(--muted);display:none}
+.side-card{position:sticky;top:96px;border-radius:var(--r);overflow:hidden;background:var(--ink);color:#EDE3D9}
+.side-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.side-card .b{padding:20px 22px 24px}
+.side-card h4{font-size:20px;color:#fff;margin-bottom:6px}
+.side-card p{margin:0 0 14px;font-size:14.5px;color:#BFB2A8}
+.side-card .row{display:flex;gap:10px;flex-wrap:wrap}
+.advisory{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* reserve */
+.reserve{background:var(--ink);color:#EDE3D9;padding:96px 0;position:relative;overflow:hidden}
+.reserve::before{content:"";position:absolute;inset:0;background:url(img/onion-volcano.jpg) center/cover;opacity:.16}
+.reserve .wrap{position:relative}
+.res-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.planner{background:var(--paper);color:var(--text);border-radius:22px;padding:28px}
+.planner h3{font-size:26px;margin-bottom:4px}
+.planner .sub{color:var(--muted);font-size:14.5px;margin:0 0 20px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#6E6058;margin-bottom:7px}
+.field input,.field select{width:100%;font:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid #D8CBBB;background:#fff;outline:none}
+.field input:focus,.field select:focus{border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stepper{display:flex;align-items:center;border:1.5px solid #D8CBBB;border-radius:12px;background:#fff;overflow:hidden}
+.stepper button{width:48px;height:48px;border:0;background:transparent;font-size:22px;cursor:pointer;color:var(--text)}
+.stepper button:hover{background:var(--paper2)}
+.stepper output{flex:1;text-align:center;font-weight:700;font-size:17px}
+.summary{background:var(--coal2);border:1px solid var(--line);border-radius:22px;padding:28px}
+.summary .big{font-family:"Shippori Mincho B1",serif;font-size:28px;color:#fff;line-height:1.2}
+.summary .meta{color:#B9ACA2;margin:6px 0 18px;font-size:15px}
+.notes{list-style:none;margin:0 0 22px;padding:0}
+.notes li{display:flex;gap:12px;padding:12px 0;border-top:1px solid #3A312D;font-size:15px}
+.notes li svg{width:20px;height:20px;flex:none;color:var(--gold);margin-top:2px}
+.notes li b{color:#fff}
+.summary .row{display:flex;gap:10px;flex-wrap:wrap}
+.summary .fine{font-size:12.5px;color:#9A8D84;margin:12px 0 0}
+
+/* celebrate */
+.celebrate{padding:96px 0;background:var(--paper2)}
+.cel-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.cel-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cel-pics img{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.cel-pics img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+.cel-list{list-style:none;padding:0;margin:22px 0 26px}
+.cel-list li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid #D9CCBB;font-size:16px}
+.cel-list li span{color:var(--muted);font-size:14px;display:block}
+.cel-list li b{color:var(--red-d);white-space:nowrap}
+
+/* gallery */
+.gallery{padding:96px 0;background:var(--coal)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(19,16,17,.78);color:#fff;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.gal .w2{grid-column:span 2}
+.gal .h2{grid-row:span 2}
+
+/* story */
+.story{padding:96px 0}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story-pic{position:relative}
+.story-pic img{border-radius:22px;aspect-ratio:4/3.3;object-fit:cover;width:100%}
+.stamp{position:absolute;right:-14px;bottom:-22px;background:var(--red);color:#fff;border-radius:50%;width:132px;height:132px;display:grid;place-items:center;text-align:center;box-shadow:0 14px 30px -12px rgba(0,0,0,.5);transform:rotate(-8deg)}
+.stamp b{font-family:"Shippori Mincho B1",serif;font-size:38px;display:block;line-height:1}
+.stamp span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.story h2{font-size:clamp(30px,4vw,44px);margin:12px 0 18px}
+.story p{color:#4F443E;font-size:17px}
+.jp{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.jp div{background:var(--paper2);border-radius:14px;padding:14px 16px}
+.jp b{font-family:"Shippori Mincho B1",serif;font-size:24px;display:block}
+.jp span{font-size:13.5px;color:var(--muted)}
+.quote{margin:28px 0 0;padding:22px 24px;border-left:4px solid var(--red);background:#fff;border-radius:0 16px 16px 0}
+.quote p{margin:0 0 10px;font-size:16px;color:var(--text)}
+.quote cite{font-style:normal;font-weight:700;font-size:14px}
+.quote cite span{color:var(--muted);font-weight:500}
+.award{display:inline-flex;gap:10px;align-items:center;margin-top:18px;font-size:14px;color:var(--muted)}
+.award b{color:var(--text)}
+
+/* visit */
+.visit{background:var(--ink);color:#EDE3D9;padding:96px 0}
+.visit-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:22px}
+.vcard{background:var(--coal2);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.vcard h3{font-size:22px;color:#fff;margin-bottom:14px}
+.vcard.photo{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.vcard.photo img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.vcard.photo .b{padding:22px 24px 26px}
+.addr{font-size:17px;color:#fff;font-weight:600;margin:0 0 4px}
+.vcard p{margin:0 0 14px;color:#BFB2A8;font-size:15px}
+.hours{width:100%;border-collapse:collapse;font-size:14.5px}
+.hours td{padding:9px 0;border-top:1px solid #3A312D;vertical-align:top}
+.hours td:last-child{text-align:right;color:#E4D9CE}
+.hours tr.today td{color:var(--gold-l);font-weight:700}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500;font-size:12px;color:#B9ACA2}
+.hrs-h{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold);margin:4px 0 4px}
+.policy{list-style:none;padding:0;margin:0;font-size:14px;color:#BFB2A8}
+.policy li{padding:9px 0;border-top:1px solid #3A312D}
+.policy b{color:#fff}
+.links{display:flex;flex-direction:column;gap:10px}
+.links a{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:600}
+.links svg{width:20px;height:20px;color:var(--gold)}
+
+footer{background:#0C0A0A;color:#8E827A;font-size:14px;padding:34px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .logo b{font-size:24px}
+footer a{color:#CFC3B8}
+
+.mbar{display:none}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#fff;color:var(--text);padding:12px 18px;border-radius:12px;box-shadow:0 14px 34px -12px rgba(0,0,0,.4);font-weight:600;font-size:14.5px;opacity:0;visibility:hidden;pointer-events:none;transition:.25s;z-index:80}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1080px){
+  nav.main{display:none}
+  .head-cta{margin-left:auto}
+  .ways .grid{grid-template-columns:1fr 1fr}
+  .specials{grid-template-columns:1fr 1fr}
+  .specials .sp.feature{grid-column:span 2}
+  .menu-body{grid-template-columns:1fr}
+  .side-card{display:none}
+  .visit-grid{grid-template-columns:1fr 1fr}
+  .visit-grid .vcard.photo{grid-column:span 2}
+  .gal{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:760px){
+  body{padding-bottom:76px}
+  .wrap{padding:0 18px}
+  .hide-sm{display:none!important}
+  .status .wrap{justify-content:center}
+  header.top .wrap{height:62px}
+  .logo b{font-size:25px}
+  .head-cta .btn{padding:9px 14px;font-size:13.5px}
+  .hero .wrap{padding-top:54px;padding-bottom:54px}
+  .hero-bg{background-position:68% center}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(12,9,9,.55),rgba(12,9,9,.9) 70%)}
+  .hero p.lead{font-size:17px}
+  .hero .ctas .btn{flex:1 1 100%}
+  .hero-facts{gap:8px;margin-top:28px}
+  .fact{padding:10px 12px;flex:1 1 calc(50% - 8px)}
+  .fact b{font-size:19px}
+  .ways .grid{grid-template-columns:1fr;gap:14px;transform:translateY(-24px)}
+  .way{flex-direction:row}
+  .way img{width:118px;aspect-ratio:auto;height:auto;object-fit:cover}
+  .way .b{padding:14px 14px 16px}
+  .way h3{font-size:18px}
+  .way p{font-size:13.5px}
+  .ways{padding-bottom:40px}
+  .tonight{padding-bottom:64px}
+  .specials{grid-template-columns:1fr}
+  .specials .sp.feature{grid-column:auto}
+  .sp-row{grid-template-columns:1fr}
+  .menu,.reserve,.celebrate,.gallery,.story,.visit{padding:64px 0}
+  .items{grid-template-columns:1fr}
+  .res-grid{grid-template-columns:1fr}
+  .planner,.summary{padding:22px}
+  .cel-grid,.story-grid{grid-template-columns:1fr;gap:30px}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+  .gal .w2{grid-column:span 2}
+  .jp{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .jp b{font-size:20px}
+  .stamp{width:104px;height:104px;right:6px;bottom:-18px}
+  .stamp b{font-size:30px}
+  .visit-grid{grid-template-columns:1fr}
+  .visit-grid .vcard.photo{grid-column:auto}
+  .mbar{display:grid;grid-template-columns:1fr 1.25fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);border-top:1px solid #2B2422;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#E8E0D7;font-size:12px;font-weight:600;padding:7px 4px;border-radius:12px}
+  .mbar a.hot{background:var(--red);color:#fff}
+  .mbar svg{width:20px;height:20px}
+  .toast{bottom:92px}
+}
+</style>
+</head>
+<body>
+
+<div class="status">
+  <div class="wrap">
+    <span class="badge" id="badge"><i></i><b id="badge-t">Checking hours…</b> <span id="badge-s"></span></span>
+    <span class="hide-sm">1999 N Beltline Blvd, Columbia · <a href="tel:+18037821064">(803) 782-1064</a></span>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Sato Japanese Steakhouse home"><b>SATO</b><small>JAPANESE STEAKHOUSE</small></a>
+    <nav class="main">
+      <a href="#menu">Menu</a>
+      <a href="#tonight">Specials</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#celebrate">Birthdays</a>
+      <a href="#visit">Hours &amp; location</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-ghost hide-sm" href="https://ordering.chownow.com/order/12564/locations" target="_blank" rel="noopener">Order takeout</a>
+      <a class="btn btn-red" href="#reserve">Reserve a table</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg" role="img" aria-label="Flames rising off the hibachi grill at Sato"></div>
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold)">Hibachi · Sushi bar · Seafood<span class="hide-sm"> · Since 1987</span></span>
+    <h1>Dinner and a show, <em>right at your table.</em></h1>
+    <p class="lead">Columbia's Japanese steakhouse since 1987. Your chef cooks steak, seafood and fried rice on the grill in front of you, and our sushi bar rolls more than 50 kinds of sushi.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Reserve a grill table</a>
+      <a class="btn btn-ghost" href="#menu">See the menu</a>
+      <a class="btn btn-ghost" href="https://ordering.chownow.com/order/12564/locations" target="_blank" rel="noopener">Order takeout</a>
+    </div>
+    <div class="hero-facts">
+      <div class="fact"><b>$21.99</b><span>Early bird hibachi combos</span></div>
+      <div class="fact"><b>$12</b><span>Hibachi lunch, Mon–Fri</span></div>
+      <div class="fact"><b>39 years</b><span>On N Beltline Blvd</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ways dark">
+  <div class="wrap">
+    <div class="grid">
+      <a class="way" href="#menu" data-tab="hibachi">
+        <img src="img/seafood-dinner.jpg" alt="Hibachi seafood dinner with lobster, scallops and jumbo shrimp" loading="lazy">
+        <div class="b"><h3>Hibachi dinner</h3><p>Soup, salad, 2 appetizer shrimp, fried rice and vegetables come with every entrée.</p><span class="from">From $16.50 →</span></div>
+      </a>
+      <a class="way" href="#menu" data-tab="rolls">
+        <img src="img/specialty-roll.jpg" alt="Specialty sushi roll topped with masago" loading="lazy">
+        <div class="b"><h3>Sushi bar</h3><p>Nigiri, hand rolls, 36 classic rolls and 13 specialty rolls.</p><span class="from">Rolls from $5.50 →</span></div>
+      </a>
+      <a class="way" href="#menu" data-tab="lunch">
+        <img src="img/lunch-box.jpg" alt="Sato lunch box with gyoza, California roll and tempura" loading="lazy">
+        <div class="b"><h3>Lunch</h3><p>Hibachi lunch and lunch boxes, Monday–Friday 11:30 AM–2 PM.</p><span class="from">From $12.00 →</span></div>
+      </a>
+      <a class="way" href="https://ordering.chownow.com/order/12564/locations" target="_blank" rel="noopener">
+        <img src="img/steak-chicken.jpg" alt="Hibachi steak and chicken plate" loading="lazy">
+        <div class="b"><h3>Takeout</h3><p>Order ahead online and pick it up. Call us for anything special.</p><span class="from">Order online →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="tonight dark" id="tonight">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Specials</span>
+        <h2 id="sp-title">Tonight at Sato</h2>
+        <p>Specials change by the day. Pick a day to see what's on.</p>
+      </div>
+      <div class="daypick" id="daypick"></div>
+    </div>
+    <div class="specials">
+      <div class="sp feature">
+        <span class="tag">All-night hibachi special</span>
+        <h3 id="an-title">Steak, shrimp &amp; chicken</h3>
+        <div class="when" id="an-when">Sunday–Thursday, all night</div>
+        <ul id="an-list"></ul>
+      </div>
+      <div class="sp">
+        <span class="tag">Early bird</span>
+        <h3>Beat the rush <span class="now" id="eb-now" hidden>On now</span></h3>
+        <div class="when" id="eb-when">5:00–6:00 PM</div>
+        <ul>
+          <li><span>Hibachi Steak &amp; Teriyaki Chicken</span><b>21.99</b></li>
+          <li><span>Hibachi Steak &amp; Shrimp</span><b>21.99</b></li>
+          <li><span>Hibachi Shrimp &amp; Teriyaki Chicken</span><b>21.99</b></li>
+        </ul>
+      </div>
+      <div class="sp">
+        <span class="tag">At the bar</span>
+        <h3 id="dr-title">Drink special</h3>
+        <div class="when" id="dr-when"></div>
+        <ul>
+          <li><span>Wednesday · small sake</span><b>$3.50</b></li>
+          <li><span>Thursday · all house liquor</span><b>$4.50</b></li>
+          <li><span>Fri &amp; Sat · sake, buy 2 get 1</span><b>Free</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sp-row">
+      <div class="mini"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><div><h4>Sushi trio · <b>$12.99</b></h4><p>California roll, New York roll* and tuna roll*</p></div></div>
+      <div class="mini"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 2 3 3 3 0-3-1-5 0-7z"/></svg></div><div><h4>Chicken wings · <b>6 for $9</b></h4><p>Korean BBQ or Sato teriyaki</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">The menu</span>
+        <h2>Everything we cook, with prices</h2>
+        <p>Tap a section or search for a dish. Items marked * may be served raw or undercooked.</p>
+      </div>
+    </div>
+    <div class="menu-tools">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search the menu, e.g. filet, eel, udon" aria-label="Search the menu"></label>
+    </div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="menu-body">
+      <div>
+        <div class="panel-note" id="note"></div>
+        <div id="groups"></div>
+        <div class="empty" id="empty">No dishes match that search. Try "shrimp" or "roll".</div>
+        <p class="advisory">*Consumer advisory: consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness. Tell your server about any food allergy.</p>
+      </div>
+      <aside class="side-card">
+        <img id="side-img" src="img/grill-filet.jpg" alt="Filet mignon on the hibachi grill">
+        <div class="b">
+          <h4>Hungry now?</h4>
+          <p>Order online for pickup, or call and we'll have it ready. To-go orders include a 10% gratuity and don't include the appetizer shrimp.</p>
+          <div class="row">
+            <a class="btn btn-red" href="https://ordering.chownow.com/order/12564/locations" target="_blank" rel="noopener">Order online</a>
+            <a class="btn btn-ghost" href="tel:+18037821064">Call</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="reserve dark" id="reserve">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Reservations</span>
+        <h2>Plan your night at the grill</h2>
+        <p>Tell us when and how many. We'll show what to expect, then you can call us or book on Yelp.</p>
+      </div>
+    </div>
+    <div class="res-grid">
+      <form class="planner" id="planner" onsubmit="return false">
+        <h3>Your table</h3>
+        <p class="sub">Hibachi tables seat groups together, so bigger parties should book ahead.</p>
+        <div class="field">
+          <label>Guests</label>
+          <div class="stepper"><button type="button" id="minus" aria-label="Fewer guests">−</button><output id="guests">4</output><button type="button" id="plus" aria-label="More guests">+</button></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="date">Date</label><input type="date" id="date"></div>
+          <div class="field"><label for="time">Time</label><select id="time"></select></div>
+        </div>
+        <div class="field">
+          <label for="occ">Occasion</label>
+          <select id="occ">
+            <option value="">Just dinner</option>
+            <option value="birthday">Birthday</option>
+            <option value="anniversary">Anniversary</option>
+            <option value="date">Date night</option>
+            <option value="work">Work or team dinner</option>
+          </select>
+        </div>
+      </form>
+      <div class="summary" aria-live="polite">
+        <div class="big" id="s-big">Party of 4</div>
+        <div class="meta" id="s-meta"></div>
+        <ul class="notes" id="s-notes"></ul>
+        <div class="row">
+          <a class="btn btn-red" href="tel:+18037821064"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call (803) 782-1064</a>
+          <a class="btn btn-ghost" id="yelp" href="https://www.yelp.com/reservations/sato-japanese-restaurant-columbia" target="_blank" rel="noopener">Book on Yelp</a>
+        </div>
+        <p class="fine">"Book on Yelp" opens Sato's Yelp reservations page with your date, time and party size filled in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="celebrate" id="celebrate">
+  <div class="wrap cel-grid">
+    <div class="cel-pics">
+      <img src="img/onion-volcano.jpg" alt="Onion volcano on the hibachi grill" loading="lazy">
+      <img src="img/dessert.jpg" alt="Dessert on a red Sato plate" loading="lazy">
+      <img src="img/grill-lobster.jpg" alt="Lobster tail and scallops on the grill" loading="lazy">
+    </div>
+    <div>
+      <span class="eyebrow">Birthdays &amp; anniversaries</span>
+      <h2 style="font-size:clamp(30px,4vw,44px);margin-top:12px">Celebrate the Sato way</h2>
+      <p style="color:#5C4F47;font-size:17px;margin:14px 0 0">Bring the whole crew. Tell your server it's a big day and the chefs will make it one.</p>
+      <ul class="cel-list">
+        <li><div>Cupcake &amp; traditional song<span>For the birthday or anniversary guest</span></div><b>$5.00</b></li>
+        <li><div>Wear a kimono or yukata<span>Traditional Japanese dress</span></div><b>+ $2.00</b></li>
+        <li><div>Fried cheesecake or fried ice cream<span>To finish the night</span></div><b>$8.00</b></li>
+      </ul>
+      <a class="btn btn-red" href="#reserve" id="cel-btn">Plan a birthday table</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">From our grill</span>
+        <h2>Real food, cooked in front of you</h2>
+      </div>
+      <a class="btn btn-ghost" href="https://www.instagram.com/satosteakhouse" target="_blank" rel="noopener">More on Instagram</a>
+    </div>
+    <div class="gal">
+      <figure class="w2 h2"><img src="img/grill-shrimp.jpg" alt="Shrimp and broccoli on the hibachi grill" loading="lazy"><figcaption>Hibachi shrimp</figcaption></figure>
+      <figure><img src="img/nigiri.jpg" alt="Assorted nigiri at the sushi bar" loading="lazy"><figcaption>Nigiri</figcaption></figure>
+      <figure><img src="img/baked-mussels.jpg" alt="Baked mussels on a red plate" loading="lazy"><figcaption>Baked mussels</figcaption></figure>
+      <figure><img src="img/grill-steak.jpg" alt="Steak on the grill" loading="lazy"><figcaption>Ribeye on the grill</figcaption></figure>
+      <figure><img src="img/tuna-rolls.jpg" alt="Tuna-topped sushi rolls" loading="lazy"><figcaption>Sushi rolls</figcaption></figure>
+      <figure class="w2"><img src="img/shrimp-scallops.jpg" alt="Hibachi scallops and shrimp" loading="lazy"><figcaption>Scallops &amp; shrimp</figcaption></figure>
+      <figure><img src="img/calamari.jpg" alt="Fried calamari" loading="lazy"><figcaption>Fried calamari</figcaption></figure>
+      <figure><img src="img/bar.jpg" alt="The Sato bar" loading="lazy"><figcaption>The bar</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="story-pic">
+      <img src="img/exterior.jpg" alt="Sato Japanese Steakhouse at night on N Beltline Blvd" loading="lazy">
+      <div class="stamp"><div><b>1987</b><span>Since</span></div></div>
+    </div>
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2>Serving Columbia since 1987</h2>
+      <p>Sato Japanese Steakhouse is a steakhouse, sushi bar and seafood restaurant, proudly serving South Carolina with the finest, freshest ingredients.</p>
+      <p>Our chefs cook in the teppanyaki tradition, on a flat iron grill right at your table.</p>
+      <div class="jp">
+        <div><b>鉄板</b><span>Teppan: iron plate</span></div>
+        <div><b>焼き</b><span>Yaki: grilled</span></div>
+        <div><b>寿司</b><span>Sushi bar</span></div>
+      </div>
+      <blockquote class="quote">
+        <p>"This is one of the best steakhouses in Columbia! I absolutely love the entertainment that the chefs provide for the course of your meal… My favorite hibachi is their weekend special (filet mignon, chicken, and shrimp). Their steak is very tender and the chefs know how to cook it perfectly."</p>
+        <cite>M K. <span>· Sato guest</span></cite>
+      </blockquote>
+      <div class="award"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D02A2A" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg><span><b>Restaurant Guru</b> · Recommended, 2020</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit dark" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Visit</span>
+        <h2>Hours &amp; location</h2>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="vcard photo">
+        <img src="img/grill-filet.jpg" alt="Filet mignon and mushrooms on the hibachi grill" loading="lazy">
+        <div class="b">
+          <p class="addr">1999 N Beltline Blvd<br>Columbia, SC 29204</p>
+                    <div class="links">
+            <a href="https://www.google.com/maps/place/Sato+Japanese+Restaurant/@34.0133155,-80.9867309,17z" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Get directions</a>
+            <a href="tel:+18037821064"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(803) 782-1064</a>
+            <a href="mailto:satosteakhouse@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>satosteakhouse@gmail.com</a>
+            <a href="https://www.instagram.com/satosteakhouse" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@satosteakhouse</a>
+            <a href="https://www.facebook.com/satosteakhouse/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg>Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="vcard">
+        <h3>Hours</h3>
+        <div class="hrs-h">Dinner</div>
+        <table class="hours" id="hours"></table>
+        <div class="hrs-h" style="margin-top:18px">Lunch</div>
+        <table class="hours"><tr id="lunch-row"><td>Monday–Friday</td><td>11:30 AM–2:00 PM</td></tr></table>
+      </div>
+      <div class="vcard">
+        <h3>Good to know</h3>
+        <ul class="policy">
+          <li><b>Reservations:</b> call us, or book on Yelp.</li>
+          <li><b>Parties of 6 or more:</b> an 18% gratuity is added.</li>
+          <li><b>After 9 PM:</b> gratuity is added to every check.</li>
+          <li><b>Sharing a hibachi meal:</b> a sharing charge applies. Ask your server.</li>
+          <li><b>Military discount:</b> for the service member's meal. Not at lunch or with early bird.</li>
+          <li><b>To-go orders:</b> include a 10% gratuity, without the appetizer shrimp.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>SATO</b><small>JAPANESE STEAKHOUSE · SINCE 1987</small></a>
+    <span>1999 N Beltline Blvd, Columbia, SC 29204 · <a href="tel:+18037821064">(803) 782-1064</a></span>
+    <span>© 2026 Sato Japanese Steakhouse</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+18037821064"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="hot" href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Reserve</a>
+  <a href="https://ordering.chownow.com/order/12564/locations" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>Order</a>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ---------- menu data (from Sato's current menu pages) ---------- */
+var MENU = {
+  hibachi:{label:"Hibachi dinner", img:"img/seafood-dinner.jpg",
+    note:"<b>Every entrée comes with</b> house clear soup, salad, 2 pieces of appetizer shrimp, fried rice and hibachi vegetables (zucchini and onions), cooked at the grill. Dressings: ginger, ranch or soy.",
+    groups:[
+      {h:"Hibachi entrées", items:[
+        ["Hibachi Vegetables","",16.50],["Hibachi Teriyaki Chicken","With bell peppers",18.50],["Hibachi Spicy BBQ Chicken","",19.00],
+        ["Hibachi Ribeye Steak*","With mushrooms",26.95],["Hibachi Filet Mignon*","With mushrooms",28.50],["Hibachi Shrimp","With broccoli",20.50],["Hibachi Scallops","",25.00]]},
+      {h:"Hibachi combinations", items:[
+        ["Shrimp & Teriyaki Chicken","",24.00],["Steak* & Teriyaki Chicken","",26.50],["Steak* & Shrimp","",27.50],["Steak* & Scallops","",29.00],
+        ["Teriyaki Chicken & Scallops","",26.50],["Teriyaki Chicken & Jumbo Shrimp","",27.50],["Teriyaki Chicken & Appetizer Shrimp","",25.95],
+        ["Filet Mignon* & Teriyaki Chicken","",30.50],["Filet Mignon* & Shrimp","",31.95]]},
+      {h:"House dinners", items:[
+        ["Shogun Dinner","Filet mignon*, jumbo shrimp & teriyaki chicken",40.95],["Seafood Dinner","Lobster, scallops & jumbo shrimp",41.95],["Sato Dinner","Filet mignon*, lobster & scallops or shrimp",44.95]]}
+    ]},
+  lunch:{label:"Lunch", img:"img/lunch-box.jpg",
+    note:"<b>Monday–Friday, 11:30 AM–2:00 PM.</b> Soup and salad aren't included with lunch specials (add salad $2.99 or soup $2.99). No sharing or military discount at lunch.",
+    groups:[
+      {h:"Hibachi lunch specials", items:[["Chicken","",12.00],["Spicy BBQ Chicken","",12.75],["Shrimp","",13.00],["Steak*","",15.50],["Appetizer Shrimp Lunch","",19.49]]},
+      {h:"Lunch combinations", items:[["Chicken & Shrimp","",16.99],["Chicken & Steak*","",18.99],["Steak* & Shrimp","",19.99],["Steak*, Shrimp & Chicken","",21.99]]},
+      {h:"Lunch boxes", sub:"Fried or steamed rice with 2 pcs gyoza, 3 pcs California roll, tempura vegetables and salad", items:[["Chicken lunch box","",14.99],["Shrimp lunch box","",15.99],["Steak* lunch box","",17.99]]},
+      {h:"Lunch sides (with a meal)", items:[["Side of Steak* (3 oz)","",9.99],["Side of Scallops (4 pcs)","",8.99],["Side of Shrimp","",7.99],["Side of Appetizer Shrimp (4 pcs)","",8.99],["Side of Chicken","",6.99],["Side of Rice","",4.99],["Side of Vegetables","",4.99]]}
+    ]},
+  sushi:{label:"Sushi & nigiri", img:"img/nigiri.jpg",
+    note:"<b>Sashimi</b> can be ordered by 3 pieces: salmon $8.00, tuna $8.50.",
+    groups:[
+      {h:"Sushi combinations", items:[
+        ["Rock & Roll Combo*","6 pcs each of California, tuna & eel roll",14.50],["Sato Combo*","6 pcs of the Sato roll & 2 pcs shrimp tempura with vegetables",17.95],
+        ["Sushi Combo*","2 pcs each crab, tuna, shrimp & salmon nigiri, plus 6 pcs California roll",18.50],["Sashimi Lovers*","3 pcs each tuna, salmon, yellowtail & white fish, California roll and seaweed salad",30.00]]},
+      {h:"Nigiri (2 pcs)", items:[
+        ["Kani · crab*","",6.00],["Ebi · shrimp*","",6.00],["Hirame · flounder*","",6.00],["Sake · salmon*","",7.00],["Maguro · tuna*","",7.00],["Unagi · eel*","",7.00],
+        ["Ika · squid*","",7.00],["Tako · octopus*","",7.00],["Hamachi · yellowtail*","",7.00],["Baby octopus*","",7.50],["Amaebi · sweet shrimp*","",8.00],["Masago · capelin roe*","",8.00]]},
+      {h:"Hand rolls (1 pc)", items:[
+        ["Salmon Skin Hand Roll*","Salmon skin deep-fried, with cucumber",6.50],["California Hand Roll*","Avocado, crab & cucumber",7.00],["Eel Hand Roll*","Eel & cucumber",7.00],
+        ["Tuna Hand Roll*","Tuna & cucumber",7.00],["Spicy Tuna Hand Roll*","Tuna & cucumber with spicy sauce",7.00],["Soft Shell Crab Hand Roll*","",10.00],
+        ["Tuna Tartar Hand Roll*","",10.50],["Salmon Tartar Hand Roll*","",10.50]]}
+    ]},
+  rolls:{label:"Sushi rolls", img:"img/tuna-rolls.jpg",
+    note:"<b>36 classic rolls</b>, made to order at the sushi bar.",
+    groups:[
+      {h:"Classic rolls", items:[
+        ["Cucumber Roll","",5.50],["Crab Roll","",5.50],["Spicy Asparagus Roll","",5.50],["Dynamite Roll","Crab & shrimp with hot sauce",6.50],["Salmon Skin Roll","",6.50],["Yellowtail Roll","",6.50],
+        ["California Roll","Avocado, crab & cucumber",7.00],["Salad Roll","Lettuce, cucumber, asparagus, carrots & avocado",7.00],["Crunchy Roll","Fried shrimp & cucumber topped with eel sauce",7.50],
+        ["Eel Roll","Eel & cucumber",7.50],["Philly Roll","Smoked salmon, avocado & cream cheese",7.50],["Spicy Tuna Roll","Tuna and hot sauce",8.00],["Tuna Roll","",8.00],
+        ["Spicy Calamari Roll","Tempura squid & cucumber with hot sauce",8.99],["Caterpillar Roll","Eel & cucumber topped with avocado",9.50],
+        ["Double Tuna Roll","White fish, tuna, cucumber & avocado topped with spicy mayo",9.99],["Smokey Roll","Eel, smoked salmon, cucumber & avocado with eel sauce",9.99],
+        ["Snow Roll","Eel, avocado, cream cheese, cucumber & masago, deep-fried, topped with eel sauce",9.99],["Spicy Tuna Crunch Roll","Tuna & tempura flakes with hot sauce",9.99],
+        ["Superbowl Roll","California roll topped with avocado, crab, cucumber & masago with spicy mayo",9.99],["Dragon Roll","California roll topped with eel, avocado & eel sauce",10.00],
+        ["Super White Roll","",10.00],["Sato Roll","Deep-fried tuna roll with Sato sauce",10.25],["Crab Crunch Roll","Fried shrimp topped with crab, tempura crumbs, green onion & spicy mayo, cucumber inside",10.50],
+        ["Firecracker Roll","Tuna, salmon, flounder, yellowtail & crab, deep-fried with spicy mayo",10.50],["Pink Dragon Roll","Tempura crumbs & chopped crab topped with salmon, avocado & spicy mayo",10.50],
+        ["Spider Roll","Soft shell crab & cucumber with eel sauce",10.50],["Tuna or Salmon Tartar Roll","Tuna or salmon with lite soy, hot sauce, green onion & lime juice",10.50],
+        ["Sunset Roll","Fried shrimp & cucumber topped with tuna, avocado & hot sauce",10.99],["Rainbow Roll","Crab & cucumber topped with salmon, flounder, tuna & avocado",11.00],
+        ["Volcano Roll","Chopped crab, cream cheese, scallop & masago roe with spicy mayo",11.00],["Big Sato Roll","Tuna, salmon, crab, masago & cucumber, deep-fried in panko, topped with Sato sauce",11.50],
+        ["Triple Fish Roll","Tuna, salmon, yellowtail & avocado topped with spicy mayo",11.50],["Hot Roll","Stuffed & topped with chopped tuna, hot sauce, sesame oil & green onion",11.95],
+        ["Texas Roll","Steak, carrots, cucumber & crab with Sato sauce",13.00],["Beltline Roll","",14.95]]}
+    ]},
+  specialty:{label:"Specialty rolls", img:"img/specialty-roll.jpg",
+    note:"<b>The big ones.</b> Our chefs' signature rolls, most built around two large tempura shrimp.",
+    groups:[
+      {h:"Specialty rolls", items:[
+        ["Wasabi Roll","Salmon, jalapeño, cucumber & cream cheese, drizzled with wasabi sauce and unagi sauce",12.95],
+        ["Chef Special #2","Tuna, salmon, cucumber & avocado topped with tuna, salmon, jalapeño, wasabi, spicy mayo, eel sauce & hot sauce",14.99],
+        ["Columbia Roll","Two tempura shrimp, cucumber, avocado & cream cheese, topped with diced mixed fish in a spicy cream sauce",15.95],
+        ["Tiger Roll","Whole tempura soft shell crab, cucumber & avocado, topped with eel and avocado, spicy mayo, unagi sauce & masago",15.95],
+        ["Tuna Lover Roll","Spicy tuna, cucumber & avocado topped with white fish, red tuna and avocado",15.95],
+        ["Victoria's Secret Roll","Two tempura shrimp, crab & spicy mayo inside, topped with strawberry, avocado & honey",15.95],
+        ["Yam Yam Roll","Two tempura shrimp & crab, topped with salmon and avocado, drizzled with unagi sauce",15.95],
+        ["Birthday Roll","Two tempura shrimp, eel & cucumber, topped with avocado and crab, spicy mayo, unagi sauce & masago",16.95],
+        ["Double Decker Roll","Two tempura shrimp with 3 special sauces on top of a California roll, wrapped in nori, drizzled with unagi sauce",16.95],
+        ["Godzilla Roll","Two tempura shrimp topped with eel & avocado, spicy mayo, wasabi & unagi sauce, masago and tempura chips",16.95],
+        ["Red Dragon Roll","Spicy tuna & eel, topped with tuna and avocado, drizzled with unagi sauce",16.95],
+        ["Triple Delight Roll","California roll topped with spicy tuna and slices of tuna, salmon & avocado",16.95],
+        ["Yami Roll","Crab & avocado, tempura-fried, topped with eel and salmon, spicy mayo, unagi sauce & masago",16.95]]}
+    ]},
+  starters:{label:"Starters & soups", img:"img/baked-mussels.jpg",
+    note:"<b>Start at the table</b> while the grill heats up.",
+    groups:[
+      {h:"Appetizers", items:[
+        ["Edamame","",6.00],["Chicken Tenders","",8.00],["Fried Calamari","",8.00],["Gyoza","Fried beef dumplings with vegetables",8.00],["Spring Rolls","",8.00],
+        ["Shumai","Fried shrimp dumplings",8.00],["Baked Mussels*","Masago, chopped crab, cream cheese & hot mayo on top",9.00],["Shrimp Cocktail","",9.00],
+        ["Shrimp & Vegetable Tempura","2 pcs tempura shrimp & tempura vegetables",9.95],["Softshell Tataki*","",11.00],["Beef Tataki*","Over a bed of onions with citrus sauce",11.50],
+        ["Tuna Tataki*","Over a bed of onions with citrus sauce",11.50],["Shrimp Tempura","5 pcs tempura shrimp & tempura vegetables",12.95]]},
+      {h:"Soups & salads", items:[
+        ["House Clear Soup","Large 16 oz size, 7.00",3.99],["House Salad","",3.99],["Miso Soup","",4.50],["Seaweed Salad","Wakame",6.50],["Squid Salad","Ika sansei",6.50],
+        ["Authentic Noodle Soup","Spicy ramen noodle",8.95],["Udon","Thick wheat noodles with tempura shrimp, crab, zucchini & carrots",10.50]]}
+    ]},
+  kids:{label:"Kids & extras", img:"img/grill-steak.jpg",
+    note:"<b>Kids' dinners</b> (12 and under, not for sharing) come with hibachi vegetables, fried rice, and soup or salad.",
+    groups:[
+      {h:"For children", items:[["Hibachi Teriyaki Chicken","",13.50],["Hibachi Shrimp","",16.50],["Hibachi Ribeye Steak","",18.50]]},
+      {h:"Early bird special", sub:"Mon–Fri 5:00–6:00 PM · Sat–Sun 4:30–6:00 PM. Not shareable, no military discount or coupons.", items:[["Hibachi Steak & Teriyaki Chicken","",21.99],["Hibachi Steak & Shrimp","",21.99],["Hibachi Shrimp & Teriyaki Chicken","",21.99]]},
+      {h:"Add to your dinner", sub:"Side orders are added to an entrée meal.", items:[
+        ["Fried Rice","",5.99],["Brown Rice","",5.99],["Vegetables","",5.99],["Rice only (without a meal)","",6.99],["Chicken Teriyaki","",7.99],["Shrimp","",8.99],
+        ["Scallops","",9.99],["Jumbo Shrimp (3 pcs)","",10.99],["Chicken Teriyaki, white meat","",11.99],["Ribeye Steak*","",16.99],["Lobster","",18.50],["Filet Mignon*","",18.99]]}
+    ]},
+  drinks:{label:"Drinks & dessert", img:"img/bar.jpg",
+    note:"<b>Full bar</b> with sake, Japanese beer, frozen drinks and house wines by the glass from 6.50.",
+    groups:[
+      {h:"Sato favorite cocktails", items:[
+        ["Long Island Iced Tea","",8.00],["White Peach Chu-Hai","White peach juice, club soda & sake",8.00],["Bahama Mama","Pineapple juice, grenadine & Malibu rum",8.00],
+        ["Cosmopolitan","",8.50],["Dirty Martini","",8.50],["Blue Sky Shot","Peach schnapps, vodka & Bailey's",9.00],["Sex on the Beach","",9.00],["Bloody Mary","",9.00],["Mojito","",9.50]]},
+      {h:"Sake & beer", items:[
+        ["Hot sake, small","Sho Chiku Bai. Flavored 7.75: sour apple, peach, coconut, strawberry, banana, melon, watermelon",7.50],["Hot sake, large","Flavored 10.25",10.00],
+        ["Purple Haze","Sho Chiku Bai with Chambord. Large 11.50",9.00],["Sake bomb","With imported beer. Domestic 6.50",7.50],
+        ["Japanese beer","Sapporo Premier or Light, Asahi Dry, Kirin Ichiban or Light",5.50],["Sapporo Reserve (12 oz)","",8.50],["Plum wine by the glass","Kinsen 6.00 · Kikkoman 6.50",6.00]]},
+      {h:"Frozen", items:[
+        ["Blue Voodoo","",8.00],["Coladas","Banana, mango, piña, strawberry or wildberry",8.00],["Daiquiris","Bananaberry, mango, strawberry, wildberry or peach",8.00],
+        ["Fuzzy Mango","",8.00],["Lava Flow","",8.00],["Tropicolada","",9.00],["Tropical Passion","",9.00],["Mudslide","",11.50]]},
+      {h:"No alcohol", items:[["Soft drinks","",3.99],["Coffee & tea","Sweet, unsweet, green tea or coffee",3.99],["Smurf or Shirley Temple","",4.99],["Smoothies","Strawberry, mango, banana, peach or piña colada",7.00]]},
+      {h:"Dessert", items:[["Cupcake","",2.00],["Fried Cheesecake","",8.00],["Fried Ice Cream","",8.00]]}
+    ]}
+};
+var ORDER=["hibachi","lunch","specialty","rolls","sushi","starters","kids","drinks"];
+
+var tabsEl=document.getElementById('tabs'), groupsEl=document.getElementById('groups'), noteEl=document.getElementById('note'), q=document.getElementById('q'), emptyEl=document.getElementById('empty'), sideImg=document.getElementById('side-img');
+var current='hibachi';
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function hl(s,t){s=esc(s);if(!t)return s;var i=s.toLowerCase().indexOf(t);return i<0?s:s.slice(0,i)+'<mark>'+s.slice(i,i+t.length)+'</mark>'+s.slice(i+t.length)}
+function money(p){return p.toFixed(2)}
+ORDER.forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=MENU[k].label;b.dataset.k=k;b.setAttribute('role','tab');b.onclick=function(){q.value='';show(k)};tabsEl.appendChild(b)});
+function itemHTML(it,t){return '<div class="item"><div><div class="n">'+hl(it[0],t)+'</div>'+(it[1]?'<div class="d">'+hl(it[1],t)+'</div>':'')+'</div><div class="p">'+money(it[2])+'</div></div>'}
+function show(k){
+  current=k;
+  [].forEach.call(tabsEl.children,function(b){b.classList.toggle('on',b.dataset.k===k);b.setAttribute('aria-selected',b.dataset.k===k)});
+  var m=MENU[k]; noteEl.style.display='';noteEl.innerHTML=m.note; sideImg.src=m.img; emptyEl.style.display='none';
+  groupsEl.innerHTML=m.groups.map(function(g){return '<div class="group"><h3>'+g.h+'</h3>'+(g.sub?'<p class="gsub">'+g.sub+'</p>':'')+'<div class="items">'+g.items.map(function(it){return itemHTML(it)}).join('')+'</div></div>'}).join('');
+}
+q.addEventListener('input',function(){
+  var t=q.value.trim().toLowerCase();
+  if(!t){show(current);return}
+  [].forEach.call(tabsEl.children,function(b){b.classList.remove('on')});
+  noteEl.style.display='none';var out='',n=0;
+  ORDER.forEach(function(k){MENU[k].groups.forEach(function(g){
+    var hits=g.items.filter(function(it){return (it[0]+' '+it[1]).toLowerCase().indexOf(t)>-1});
+    if(hits.length){n+=hits.length;out+='<div class="group"><h3>'+g.h+' <span style="font-family:DM Sans;font-size:14px;color:var(--muted);font-weight:500">· '+MENU[k].label+'</span></h3><div class="items">'+hits.map(function(it){return itemHTML(it,t)}).join('')+'</div></div>'}
+  })});
+  groupsEl.innerHTML=out; emptyEl.style.display=n?'none':'block';
+});
+show('hibachi');
+document.querySelectorAll('[data-tab]').forEach(function(a){a.addEventListener('click',function(){q.value='';show(a.dataset.tab)})});
+
+/* ---------- hours (America/New_York) ---------- */
+var DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var DINNER={0:[16.5,21.5],1:[17,21.5],2:[17,21.5],3:[17,21.5],4:[17,21.5],5:[17,22.5],6:[16.5,22.5]};
+var LUNCH={1:[11.5,14],2:[11.5,14],3:[11.5,14],4:[11.5,14],5:[11.5,14]};
+function fmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60),ap=hh>=12?'PM':'AM',h12=hh%12||12;return h12+(mm?':'+String(mm).padStart(2,'0'):'')+' '+ap}
+function fmtR(r){return fmt(r[0]).replace(' PM','').replace(' AM','')+'–'+fmt(r[1])}
+function nowET(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});return {d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),h:(+o.hour%24)+(+o.minute)/60,ymd:o.year+'-'+o.month+'-'+o.day}}
+var NOW=nowET();
+(function(){
+  var b=document.getElementById('badge'),t=document.getElementById('badge-t'),s=document.getElementById('badge-s'),d=NOW.d,h=NOW.h;
+  var L=LUNCH[d],D=DINNER[d];
+  if(L&&h>=L[0]&&h<L[1]){t.textContent='Open now';s.textContent='· Lunch until '+fmt(L[1])}
+  else if(h>=D[0]&&h<D[1]){t.textContent='Open now';s.textContent='· Dinner until '+fmt(D[1])}
+  else{
+    b.classList.add('closed');t.textContent='Closed now';
+    if(L&&h<L[0])s.textContent='· Opens for lunch at '+fmt(L[0]);
+    else if(h<D[0])s.textContent='· Opens for dinner at '+fmt(D[0]);
+    else{var n=(d+1)%7;s.textContent='· Opens '+(LUNCH[n]?'tomorrow at '+fmt(LUNCH[n][0]):'tomorrow at '+fmt(DINNER[n][0]))}
+  }
+  var rows=[[1,4,'Monday–Thursday'],[5,5,'Friday'],[6,6,'Saturday'],[0,0,'Sunday']];
+  document.getElementById('hours').innerHTML=rows.map(function(r){var on=(d>=r[0]&&d<=r[1]);return '<tr'+(on?' class="today"':'')+'><td>'+r[2]+'</td><td>'+fmtR(DINNER[r[0]])+'</td></tr>'}).join('');
+  if(L)document.getElementById('lunch-row').className='today';
+})();
+
+/* ---------- specials by day ---------- */
+var dp=document.getElementById('daypick'), selDay=NOW.d;
+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(function(n,i){var b=document.createElement('button');b.type='button';b.textContent=(i===NOW.d?'Today':n);b.onclick=function(){selDay=i;renderSpecials()};dp.appendChild(b)});
+function renderSpecials(){
+  var d=selDay;[].forEach.call(dp.children,function(b,i){b.classList.toggle('on',i===d)});
+  document.getElementById('sp-title').textContent=d===NOW.d?'Tonight at Sato':DAYS[d]+' at Sato';
+  var weekend=(d===5||d===6),list=document.getElementById('an-list');
+  if(weekend){document.getElementById('an-title').textContent='Filet mignon nights';document.getElementById('an-when').textContent='Friday & Saturday, all night';list.innerHTML='<li><span>Filet Mignon* &amp; Teriyaki Chicken</span><b>26.99</b></li><li><span>Filet Mignon*, Chicken &amp; Shrimp</span><b>31.99</b></li>'}
+  else{document.getElementById('an-title').textContent='Steak, shrimp & chicken';document.getElementById('an-when').textContent='Sunday–Thursday, all night';list.innerHTML='<li><span>Hibachi Steak*, Shrimp &amp; Teriyaki Chicken</span><b>28.99</b></li><li><span>Includes soup, salad, fried rice &amp; vegetables</span><b>✓</b></li>'}
+  var eb=(d===0||d===6)?[16.5,18]:[17,18];document.getElementById('eb-when').textContent=DAYS[d]+' · '+fmtR(eb);
+  document.getElementById('eb-now').hidden=!(d===NOW.d&&NOW.h>=eb[0]&&NOW.h<eb[1]);
+  var dr={3:['$3.50 small sake','Wednesday, all night'],4:['$4.50 house liquor','Thursday, all night'],5:['Sake: buy 2, get 1 free','Friday, with a meal'],6:['Sake: buy 2, get 1 free','Saturday, with a meal']}[d];
+  document.getElementById('dr-title').textContent=dr?dr[0]:'Weekly drink specials';
+  document.getElementById('dr-when').textContent=dr?dr[1]:'Wednesday through Saturday';
+}
+renderSpecials();
+
+/* ---------- reservation planner ---------- */
+var g=4,gEl=document.getElementById('guests'),dateEl=document.getElementById('date'),timeEl=document.getElementById('time'),occEl=document.getElementById('occ');
+dateEl.value=NOW.ymd; dateEl.min=NOW.ymd;
+function dayOf(ymd){var p=ymd.split('-');return new Date(+p[0],+p[1]-1,+p[2]).getDay()}
+function fillTimes(){
+  var d=dayOf(dateEl.value),prev=timeEl.value,opts=[],L=LUNCH[d],D=DINNER[d],h;
+  if(L)for(h=L[0];h<=L[1]-0.5;h+=0.5)opts.push(h);
+  for(h=D[0];h<=D[1]-1;h+=0.5)opts.push(h);
+  timeEl.innerHTML=opts.map(function(h){return '<option value="'+h+'">'+fmt(h)+(L&&h<14?' · lunch':'')+'</option>'}).join('');
+  if(prev&&opts.indexOf(+prev)>-1)timeEl.value=prev;else timeEl.value=opts.indexOf(18.5)>-1?18.5:opts[opts.length-1];
+}
+var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>';
+var INFO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>';
+function render(){
+  gEl.textContent=g;
+  var d=dayOf(dateEl.value),h=+timeEl.value,occ=occEl.value,notes=[];
+  var p=dateEl.value.split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]);
+  document.getElementById('s-big').textContent='Party of '+g+(occ==='birthday'?' · birthday':occ==='anniversary'?' · anniversary':'');
+  document.getElementById('s-meta').textContent=dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+' at '+fmt(h);
+  var lunch=LUNCH[d]&&h<14;
+  if(lunch)notes.push([ICON,'<b>Lunch:</b> hibachi lunch specials from $12.00. No sharing at lunch.']);
+  else{
+    var eb=(d===0||d===6)?[16.5,18]:[17,18];
+    if(h>=eb[0]&&h<eb[1])notes.push([ICON,'<b>Early bird pricing:</b> $21.99 hibachi combos until 6 PM.']);
+    notes.push([ICON,(d===5||d===6)?'<b>All night:</b> filet mignon & chicken $26.99, or filet, chicken & shrimp $31.99.':'<b>All night:</b> hibachi steak, shrimp & chicken $28.99.']);
+    var dr={3:'$3.50 small sake tonight.',4:'$4.50 house liquor tonight.',5:'Sake is buy 2, get 1 free with a meal.',6:'Sake is buy 2, get 1 free with a meal.'}[d];
+    if(dr)notes.push([ICON,'<b>At the bar:</b> '+dr]);
+  }
+  if(occ==='birthday'||occ==='anniversary')notes.push([ICON,'<b>Celebrating?</b> Add a cupcake &amp; song for $5, and a kimono or yukata for $2 more.']);
+  if(g>=6)notes.push([INFO,'<b>Party of 6 or more:</b> an 18% gratuity is added. Call ahead so we can seat you together.']);
+  if(h>=21)notes.push([INFO,'<b>After 9 PM:</b> gratuity is added to every check.']);
+  document.getElementById('s-notes').innerHTML=notes.map(function(n){return '<li>'+n[0]+'<span>'+n[1]+'</span></li>'}).join('');
+  var hh=Math.floor(h),mm=Math.round((h-hh)*60);
+  document.getElementById('yelp').href='https://www.yelp.com/reservations/sato-japanese-restaurant-columbia?date='+dateEl.value+'&time='+String(hh).padStart(2,'0')+String(mm).padStart(2,'0')+'&covers='+g;
+}
+document.getElementById('minus').onclick=function(){if(g>1){g--;render()}};
+document.getElementById('plus').onclick=function(){if(g<30){g++;render()}};
+dateEl.addEventListener('change',function(){if(!dateEl.value)dateEl.value=NOW.ymd;fillTimes();render()});
+timeEl.addEventListener('change',render);occEl.addEventListener('change',render);
+document.getElementById('cel-btn').addEventListener('click',function(){occEl.value='birthday';if(g<6){g=8};render()});
+fillTimes();render();
+</script>
+</body>
+</html>
